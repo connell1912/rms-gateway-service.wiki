@@ -12,3 +12,8 @@ Zuul runs inbound filters then the requests will be turned into proxies. The res
 
 ## Filters
 The filters are where the logic occurs for the gateway. They have the ability to perform large range of actions.
+* Inbound filters run before being routed to the origin. This filter can be used for authentication and routing.
+* Endpoint Filters are used for returning static responses.
+* Outbound Filters run after getting a hold of the response from the origin. This is used for adding custom headers, metrics, and decorating the response for the user.
+
+There are two types of filters the synchronous and the asynchronous.
