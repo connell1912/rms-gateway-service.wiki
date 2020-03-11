@@ -7,6 +7,7 @@ Since the project utilizes the Netflix microservice architecture, the gateway se
 
 # How it works
 ![Zuul](https://cdn.discordapp.com/attachments/686602349652738048/687296061005496321/Zuul-1.png)
+
 Zuul runs inbound filters then the requests will be turned into proxies. The response will then be returned after running outbound filters.
 
 ## Filters
